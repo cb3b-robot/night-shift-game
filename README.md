@@ -9,8 +9,10 @@ Open `index.html` in a modern browser, or publish this repository with **GitHub 
 ## Controls
 
 - **W / S** or up / down: walk forward and back
-- **A / D** or left / right: turn
+- **A / D**: strafe left and right
+- **Left / right arrows**: turn
 - **Shift**: run
+- **C**: toggle mouse-look shift lock
 - **E**: mop a nearby spill or leave through the exit
 - **Esc**: pause / resume
 
