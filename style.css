@@ -15,3 +15,5 @@ h1 em{color:#f4d76d}
 button{background:#edcc5b;color:#2b210b}
 button:hover{background:#ffe58c}
 @media(max-width:600px){.keys{grid-template-columns:1fr 1fr}}
+
+#weapon-readout{position:absolute;z-index:2;left:26px;bottom:22px;display:flex;align-items:center;gap:12px;padding:9px 12px;background:rgba(27,20,7,.82);border:1px solid rgba(242,206,88,.45);color:#e6d49b;font:10px var(--mono);letter-spacing:.08em}#weapon-readout b{font:700 22px var(--display);color:#f2ce58;min-width:18px;text-align:center}@media(max-width:600px){#weapon-readout{left:15px;bottom:18px;padding:7px 9px;gap:8px}}
