@@ -4,35 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#3a2a0d">
-  <title>Night Shift — Backrooms janitor</title>
-  <link rel="stylesheet" href="style.css?v=yellow-3d-2">
+  <title>The Backrooms — Level 0</title>
+  <link rel="stylesheet" href="style.css?v=backrooms-6">
 </head>
 <body>
   <main id="game-shell">
     <canvas id="game" aria-label="Night Shift game"></canvas>
     <div class="grain"></div>
     <section id="title" class="screen">
-      <div class="eyebrow">AFTER HOURS • FACILITIES DEPT.</div>
-      <h1>NIGHT<br><em>SHIFT</em></h1>
-      <p class="tagline">The halls are endless. Your shift isn’t.</p>
-      <button id="start">CLOCK IN <span>→</span></button>
-      <div class="title-foot">EMPLOYEE 047&nbsp;&nbsp; / &nbsp;&nbsp;LEVEL B-04</div>
+      <div class="eyebrow">NO MAP • NO WAY BACK</div>
+      <h1>THE<br><em>BACKROOMS</em></h1>
+      <p class="tagline">The halls keep going. Something is following.</p>
+      <button id="start">ENTER LEVEL 0 <span>→</span></button>
+      <div class="title-foot">SIGNAL LOST&nbsp;&nbsp; / &nbsp;&nbsp;LEVEL 0</div>
     </section>
     <section id="tutorial" class="modal hidden">
       <div class="card">
-        <div class="eyebrow">YOUR ASSIGNMENT</div>
-        <h2>Clean up.<br>Find the way out.</h2>
-        <p>Somebody tracked something awful through the building. Clean every spill, then locate the exit before the lights go out.</p>
-        <div class="keys"><span><b>W / S</b> Walk forward / back</span><span><b>A / D</b> Strafe left / right</span><span><b>← / →</b> Turn left / right</span><span><b>SHIFT</b> Run</span><span><b>C</b> Toggle mouse look</span><span><b>E</b> Mop nearby mess</span><span><b>ESC</b> Pause</span></div>
+        <div class="eyebrow">YOU ARE LOST</div>
+        <h2>Find the signal.<br>Find the way out.</h2>
+        <p>The halls are larger than they should be. Find three signal fragments to wake the exit. Two creatures roam the maze and follow the signal, so keep moving.</p>
+        <div class="keys"><span><b>W / S</b> Walk forward / back</span><span><b>A / D</b> Strafe left / right</span><span><b>← / →</b> Turn left / right</span><span><b>SHIFT</b> Run</span><span><b>C</b> Toggle mouse look</span><span><b>E</b> Take fragment / use exit</span><span><b>ESC</b> Pause</span></div>
         <button id="begin">GOT IT <span>→</span></button>
       </div>
     </section>
     <section id="pause" class="modal hidden"><div class="card compact"><div class="eyebrow">SHIFT PAUSED</div><h2>Take a breath.</h2><p>The building won’t.</p><button id="resume">BACK TO WORK <span>→</span></button><button class="text-button" id="restart">Restart shift</button></div></section>
     <section id="ending" class="modal hidden"><div class="card compact"><div class="eyebrow" id="end-kicker">SHIFT COMPLETE</div><h2 id="end-title">You made it.</h2><p id="end-copy">Clock out and don’t look back.</p><button id="again">PLAY AGAIN <span>→</span></button></div></section>
-    <header id="hud" class="hidden"><div class="hud-brand">NIGHT<span>SHIFT</span></div><div class="objective"><div class="eyebrow">TONIGHT’S TASK</div><div id="task">Clean the spills</div><div class="progress"><i id="progress"></i></div></div><div class="counter"><b id="count">0</b><span>/ 5 CLEAN</span></div><div class="clock"><span>SHIFT TIME</span><b id="time">03:00</b></div></header>
+    <header id="hud" class="hidden"><div class="hud-brand">BACKROOMS<span> / LEVEL 0</span></div><div class="objective"><div class="eyebrow">YOUR OBJECTIVE</div><div id="task">Find signal fragments</div><div class="progress"><i id="progress"></i></div></div><div class="counter"><b id="count">0</b><span>/ 3 FOUND</span></div><div class="clock"><span>SHIFT TIME</span><b id="time">04:00</b></div></header>
     <div id="hint" class="hidden"></div>
     <div id="toast" class="hidden"></div>
   </main>
-  <script src="game-3d.js?v=yellow-3d-3"></script>
+  <script src="game-3d.js?v=backrooms-monster-6"></script>
 </body>
 </html>
